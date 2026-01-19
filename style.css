@@ -1,8 +1,19 @@
+:root {
+  --bg-main: #f8fafc; /* background utama */
+  --bg-card: #ffffff; /* card */
+  --text-main: #0f172a; /* judul */
+  --text-secondary: #475569; /* paragraf */
+  --accent: #2563eb; /* biru elegan */
+  --border-soft: #e2e8f0;
+}
+
 * {
   padding: 0;
   margin: 0;
 
   box-sizing: border-box;
+
+  font-family: sans-serif;
 }
 
 header {
@@ -14,8 +25,14 @@ header {
 }
 
 body {
-  background-color: #edf6ff;
+  background-color: var(--bg-main);
+  color: var(--text-secondary);
+
+  font-family: "Inter", sans-serif;
+
+  line-height: 1.7;
 }
+
 nav {
   background-color: white;
   color: #516274;
@@ -49,10 +66,11 @@ nav {
 }
 
 .beranda {
-  background-color: white;
+  background-color: var(--bg-main);
+  color: var(--text-secondary);
 
   margin: 50px;
-  padding: 10px;
+  padding: 80px 40px;
   gap: 30px;
 
   display: flex;
@@ -61,6 +79,27 @@ nav {
   align-items: center;
   text-align: center;
   justify-content: center;
+}
+
+.beranda > img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  object-fit: cover;
+
+  display: block;
+  border-radius: 35%;
+}
+
+.beranda > button {
+  border-radius: 8px;
+  border: aquamarine;
+
+  background-color: aquamarine;
+}
+
+.beranda span {
+  color: aquamarine;
 }
 
 .karir {
@@ -71,16 +110,23 @@ nav {
   gap: 30px;
 
   display: flex;
-  flex-direction: row;
-
-  align-items: center;
-  text-align: center;
-  justify-content: center;
+  flex-direction: column;
 }
 
-.karir1 .karir2 {
+.karirItem {
   display: flex;
-  flex-direction: column;
+  align-items: center;
+
+  gap: 20px;
+}
+
+.karirItem img {
+  width: 80px;
+  height: auto;
+}
+
+.karirText {
+  text-align: left;
 }
 
 .skillKu {
@@ -91,9 +137,99 @@ nav {
   gap: 30px;
 
   display: flex;
-  flex-direction: row;
+  flex-direction: column;
 
   align-items: center;
   text-align: center;
   justify-content: center;
+}
+
+.listSkill {
+  display: flex;
+  flex-direction: row;
+
+  gap: 40px;
+}
+
+.html > img {
+  width: 100%;
+  max-width: 100px;
+  height: auto;
+  object-fit: cover;
+  display: block;
+}
+
+.css > img {
+  width: 100%;
+  max-width: 100px;
+  height: auto;
+  object-fit: cover;
+  display: block;
+}
+
+.js > img {
+  width: 100%;
+  max-width: 100px;
+  height: auto;
+  object-fit: cover;
+  display: block;
+}
+
+.gridContainer {
+  margin: 50px;
+  padding: 10px;
+  gap: 30px;
+
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, auto);
+  grid-gap: 5px;
+
+  background-color: rgb(255, 255, 255);
+}
+
+.gridTemplate {
+  background-color: aquamarine;
+  padding: 20px;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: flex-start;
+  text-align: left;
+  justify-content: center;
+}
+
+.deskripsiProjek {
+  display: flex;
+  flex-direction: column;
+
+  text-align: justify;
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+}
+
+.deskripsiProjek > img {
+  width: 100%;
+  max-width: 700px;
+  height: auto;
+
+  object-fit: cover;
+  display: block;
+}
+
+footer > p,
+ul {
+  gap: 50px;
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+}
+
+footer > ul {
+  list-style: none;
+  color: #516274;
 }
